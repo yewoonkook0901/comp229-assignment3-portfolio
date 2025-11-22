@@ -43,13 +43,13 @@ body {
   box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
 }
 
-/* 卡片標題 */
+
 .card h2,
 .card-wide h2 {
   margin: 0 0 16px;
 }
 
-/* 表單欄位 */
+
 .form-field {
   margin-bottom: 16px;
 }
@@ -75,7 +75,7 @@ body {
   min-height: 80px;
 }
 
-/* 主要按鈕 */
+
 .button-primary {
   width: 100%;
   padding: 10px 0;
@@ -92,7 +92,7 @@ body {
   background: #4338ca;
 }
 
-/* 次要按鈕（如果之後要用） */
+
 .button-secondary {
   padding: 8px 16px;
   border-radius: 6px;
@@ -101,21 +101,21 @@ body {
   cursor: pointer;
 }
 
-/* 錯誤訊息 */
+
 .error-text {
   color: #dc2626;
   font-size: 14px;
   margin-top: 4px;
 }
 
-/* 成功訊息 */
+
 .success-text {
   color: #16a34a;
   font-size: 14px;
   margin-top: 4px;
 }
 
-/* Navbar 樣式 */
+
 .navbar {
   background: #e5e7eb;
   border-bottom: 1px solid #d1d5db;
@@ -146,7 +146,7 @@ body {
   text-decoration: underline;
 }
 
-/* Contact 頁：照你要求不居中，只是好看一點 */
+
 .page-contact {
   max-width: 900px;
   margin: 24px auto;

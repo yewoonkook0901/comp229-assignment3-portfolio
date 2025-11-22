@@ -22,15 +22,15 @@ function App() {
         <Navbar />
         <main className="app-main">
           <Routes>
-            {/* 首頁就是登入頁 */}
+            
             <Route path="/" element={<Signin />} />
 
-            {/* 公開頁面 */}
+          
             <Route path="/signin" element={<Signin />} />
             <Route path="/signup" element={<Signup />} />
             <Route path="/contact" element={<Contact />} />
 
-            {/* 需要登入的頁面 */}
+          
             <Route
               path="/dashboard"
               element={

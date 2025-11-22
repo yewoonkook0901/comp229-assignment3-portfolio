@@ -3,7 +3,7 @@ import React from "react";
 
 function Contact() {
   return (
-    // 外層：讓內容在畫面中間
+    
     <div
       style={{
         minHeight: "70vh",
@@ -12,7 +12,7 @@ function Contact() {
         alignItems: "center",
       }}
     >
-      {/* 內層：文字置中 */}
+     
       <div style={{ textAlign: "center", maxWidth: "600px" }}>
         <h1>Contact Us</h1>
         <p>

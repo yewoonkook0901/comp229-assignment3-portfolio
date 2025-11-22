@@ -4,7 +4,7 @@ import Education from "../models/education.model.js";
 const create = async (req, res) => {
   try {
     const edu = await Education.create({
-      userId: req.auth._id, // requireSignin 放進去的 user 資訊
+      userId: req.auth._id, 
       school: req.body.school,
       program: req.body.program,
       startYear: req.body.startYear,
